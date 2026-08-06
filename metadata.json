@@ -1,0 +1,6 @@
+{
+  "name": "Nexus WA - WhatsApp Orchestrator & AI Agent",
+  "description": "Plataforma SaaS de orquestração inteligente de campanhas de WhatsApp com Agente Copiloto de IA, monitoramento de filas em tempo real, CRM e analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
